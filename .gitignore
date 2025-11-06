@@ -1,0 +1,18 @@
+# Byte-compiled / cached files
+__pycache__/
+*.py[cod]
+
+# Virtual environments and local tooling
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# OS-specific clutter
+.DS_Store
+
+# Logs and coverage
+*.log
+.coverage
+coverage.xml
